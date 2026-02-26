@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPAN-113 Lab 6 - Async JavaScript</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .controls { display: flex; gap: 12px; margin: 16px 0; flex-wrap: wrap; }
+    button { padding: 10px 14px; cursor: pointer; }
+    #output { border: 1px solid #ccc; padding: 16px; border-radius: 8px; min-height: 120px; }
+    .loading { background: #f1f5ff; border: 1px solid #c9d6ff; padding: 10px; border-radius: 6px; margin: 10px 0; }
+    .error { background: #ffe7e7; border: 1px solid #ffb3b3; padding: 10px; border-radius: 6px; margin: 10px 0; }
+    .card { border: 1px solid #ddd; padding: 12px; border-radius: 8px; margin: 12px 0; }
+    small { color: #666; }
+  </style>
+</head>
+<body>
+  <h1>JavaScript Lab 6 — Asynchronous JavaScript</h1>
+  <p><small>Compare sequential vs parallel fetching. Comments may randomly fail (30%) to test error handling.</small></p>
+
+  <div class="controls">
+    <button id="sequentialBtn">Sequential Fetch</button>
+    <button id="parallelBtn">Parallel Fetch</button>
+  </div>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
